@@ -1,0 +1,8 @@
+Photography notes
+-----------------
+The HTML pages reference real-photo image assets served by the Unsplash CDN (images.unsplash.com).
+The images are not bundled in the ZIP; they load from the internet when the pages are viewed online.
+Image URLs are assigned by subject (wildlife, savannah, coast, mountain, lake, lodge, etc.).
+Before commercial launch, review the selected image at each URL, retain only images that accurately match
+the page, and check the current Unsplash License/source information. Replace any image that does not
+match the relevant destination or activity. Do not hotlink third-party photos if their terms prohibit it.
